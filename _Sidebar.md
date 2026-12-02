@@ -1,0 +1,5 @@
+- [Home](https://github.com/ItsN3M3515/homelab-dashboard/wiki/Home)
+- [Architecture](https://github.com/ItsN3M3515/homelab-dashboard/wiki/Architecture)
+- [Delivery and quality](https://github.com/ItsN3M3515/homelab-dashboard/wiki/Delivery-and-quality)
+- [Security and privacy](https://github.com/ItsN3M3515/homelab-dashboard/wiki/Security-and-privacy)
+- [Releases](https://github.com/ItsN3M3515/homelab-dashboard/releases)
